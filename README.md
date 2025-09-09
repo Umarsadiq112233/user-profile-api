@@ -1,16 +1,18 @@
 # week4_api_integration
 
-A new Flutter project.
+# User Profile Data Fetching (Flutter + API)
 
-## Getting Started
+This project demonstrates how to **fetch user profile data from an API** and display it in a Flutter app.  
+It is useful for apps where users log in and their personal details (such as name, email, role, or department) need to be shown on a profile page or dashboard.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
+- Fetch user profile details from a REST API  
+- Display user data in a clean Flutter UI  
+- Error handling and loading states  
+- Easy to extend with authentication or more APIs  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
